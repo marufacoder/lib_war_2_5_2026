@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav-item{
+    margin-left:40px;
+}
+.nav-item a{
+    color: white;
+    font-weight: 700;
+    background-color: rgb(20, 131, 243);
+    border-radius: 10px;
+    transition: 0.5s ease;
+}
+.nav-item a:hover{
+    color:rgb(243, 187, 187);
+    font-weight: 700;
+    background-color: rgb(49, 17, 4);
+    border-radius: 10px;
+    transform: translateY(-5px);
+}
+.nav-item a.active{
+    color: rgb(35, 36, 36) !important;
+}
+.text-justify{
+    text-align: justify;
+}
+.card{
+    transition: 0.5s ease;
+overflow: hidden;
+}
+.card:hover{
+  border: 1px solid green;
+transform: translateY(-5px);
+}
+.card img{
+    transition : 0.5s ease;
+    height: 250px;
+    object-fit: cover;
+}
+.card img:hover{
+transform: scale(1.1);
+}
